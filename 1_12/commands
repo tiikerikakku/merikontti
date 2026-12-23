@@ -1,0 +1,2 @@
+docker build -t reakt .
+docker run --rm -p 5001:5001 reakt
