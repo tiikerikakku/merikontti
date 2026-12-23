@@ -1,0 +1,4 @@
+docker build -t mene2 -f Dockerfile.backend ..
+docker build -t reakt2 -f Dockerfile.frontend ..
+docker run --rm -p 8080:8080 mene2
+docker run --rm -p 5001:5001 reakt2
