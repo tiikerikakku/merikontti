@@ -1,0 +1,2 @@
+docker build -t jaava .
+docker run --rm -p 8080:8080 jaava
